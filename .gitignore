@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+env/
+build/
+dist/
+
+# Scraper Data & Logs
+output/
+DataYt/
+*.json
+*.log
+*.html
+debug_source.html
+
+# Browser Profiles (Sensitive & Large)
+chrome_profile/
+
+# Configuration & Keys
+proxies.txt
+.env
+*.key
+*.pem
+
+# IDEs & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
